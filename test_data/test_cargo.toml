@@ -1,0 +1,9 @@
+[package]
+name = "myapp"
+version = "0.1.0"
+
+[dependencies]
+serde = "1.0.195"
+tokio = "1.35.1"
+log = "0.4.20"
+sys-info = "0.9.1"
